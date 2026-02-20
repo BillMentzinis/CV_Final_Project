@@ -1,0 +1,14 @@
+# Night-only validation subset (50 images)
+path: c:/Users/billmentz/MAIN/Postgrad/CV/final_project/Datasets/val_night
+train: images
+val: images
+
+nc: 7
+names:
+  0: ship
+  1: car
+  2: cyclist
+  3: pedestrian
+  4: bus
+  5: drone
+  6: plane

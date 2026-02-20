@@ -1,0 +1,59 @@
+# ===== Model weights (large binary files -- share separately) =====
+*.pt
+*.pth
+*.onnx
+*.torchscript
+
+# ===== Dataset images and labels (too large for git) =====
+Datasets/RGBT-Tiny/
+Datasets/RGBT-Tiny_YOLO/
+Datasets/RGBT-Tiny_YOLO_rgb_ir/
+Datasets/RGBT-Tiny_YOLO_rgb_ir.zip
+Datasets/val_day/
+Datasets/val_day_full/
+Datasets/val_day_ir/
+Datasets/val_day_ir_full/
+Datasets/val_night/
+Datasets/val_night_full/
+Datasets/val_night_ir/
+Datasets/val_night_ir_full/
+# Catch-all: exclude any images or zip files anywhere under Datasets/
+Datasets/**/*.jpg
+Datasets/**/*.jpeg
+Datasets/**/*.png
+Datasets/**/*.zip
+
+# ===== Training output images inside runs/ =====
+runs/**/*.jpg
+runs/**/*.png
+
+# Keep text-based training artifacts (small, informative)
+!runs/**/args.yaml
+!runs/**/results.csv
+
+# ===== Evaluation result images (keep metrics.json) =====
+evaluation_results/**/*.png
+evaluation_results/**/*.jpg
+evaluation_results/**/*.pdf
+
+# ===== Generated outputs =====
+results_tables/
+evaluation_report.pdf
+
+# ===== Archive (not relevant to clean repo) =====
+archive/
+
+# ===== Test/development images =====
+test_images/
+
+# ===== Python cache =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ===== Misc =====
+*.log
+.DS_Store
+Thumbs.db

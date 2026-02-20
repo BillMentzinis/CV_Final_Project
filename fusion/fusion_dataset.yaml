@@ -1,0 +1,22 @@
+# YOLOv8 RGB+IR Fusion Dataset Configuration
+# Uses RGB paths for labels, pairs with IR images during loading
+
+path: c:/Users/billmentz/MAIN/Postgrad/CV/final_project/Datasets/RGBT-Tiny_YOLO_rgb_ir
+train: rgb/train/images
+val: rgb/val/images
+
+# IR images root (custom field for fusion)
+ir_root: c:/Users/billmentz/MAIN/Postgrad/CV/final_project/Datasets/RGBT-Tiny_YOLO_rgb_ir/ir
+
+# Number of classes
+nc: 7
+
+# Class names (RGBT-Tiny)
+names:
+  0: ship
+  1: car
+  2: cyclist
+  3: pedestrian
+  4: bus
+  5: drone
+  6: plane

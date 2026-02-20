@@ -1,0 +1,33 @@
+# Mid-Level Fusion Dataset Configuration
+# =======================================
+# Configuration for RGB-IR paired dataset for mid-level fusion training.
+# Uses the same structure as the early fusion dataset but with separate
+# RGB and IR roots for the dual-backbone architecture.
+
+# Dataset root (common parent for rgb and ir)
+path: c:/Users/billmentz/MAIN/Postgrad/CV/final_project/Datasets/RGBT-Tiny_YOLO_rgb_ir
+
+# RGB paths (relative to path)
+train: rgb/train/images
+val: rgb/val/images
+
+# IR root (used by custom dataset loader)
+ir_root: c:/Users/billmentz/MAIN/Postgrad/CV/final_project/Datasets/RGBT-Tiny_YOLO_rgb_ir/ir
+
+# Number of classes
+nc: 7
+
+# Class names (RGBT-Tiny dataset)
+names:
+  0: ship
+  1: car
+  2: cyclist
+  3: pedestrian
+  4: bus
+  5: drone
+  6: plane
+
+# Dataset statistics (for reference)
+# Training images: ~8000 pairs
+# Validation images: ~2000 pairs
+# Image size: 640x512 (original), resized to 640x640 for training

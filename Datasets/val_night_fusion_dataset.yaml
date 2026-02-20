@@ -1,0 +1,16 @@
+# Night-only fusion validation subset (50 paired RGB+IR images)
+path: c:/Users/billmentz/MAIN/Postgrad/CV/final_project/Datasets/val_night
+train: images
+val: images
+
+ir_root: c:/Users/billmentz/MAIN/Postgrad/CV/final_project/Datasets/val_night_ir
+
+nc: 7
+names:
+  0: ship
+  1: car
+  2: cyclist
+  3: pedestrian
+  4: bus
+  5: drone
+  6: plane
